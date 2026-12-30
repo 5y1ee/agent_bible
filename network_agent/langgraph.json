@@ -1,0 +1,5 @@
+{
+    "dependencies": ["./network_agent"],
+    "graphs": { "agent": "./network_agent/make_graph.py:graph" },
+    "env": ".env"
+}

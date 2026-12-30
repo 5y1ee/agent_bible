@@ -15,3 +15,5 @@ chroma/
 *.parquet
 .cache/
 **/.cache/
+.langgraph_api/
+chroma_db/
